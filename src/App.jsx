@@ -552,7 +552,7 @@ const DEFAULT_LIBRARY = [
     coldIdeal: 14, retard: false, bakeTemp: 0, oven: false, unit: "stuk", useHyd: false, flour: 21.7, hyd: 0, bass: 0, levain: 6.7, levainMulti: 4.5, max: 24,
     waterPhase: null, bassPhase: null, levainPhase: "bp2",
     ing: [
-      { name: "tarwebloem", g: 21.7, group: "Bloem/meel", phase: "bp1" },
+      { name: "T65", g: 21.7, group: "Bloem/meel", phase: "bp1" },
       { name: "melk (lauw)", g: 10.8, group: "Zuivel/ei", phase: "bp1" },
       { name: "suiker", g: 2, group: "Zoet", phase: "bp2" },
       { name: "neutrale olie", g: 1.33, group: "Vet", phase: "bp2" },
